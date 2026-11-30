@@ -19,7 +19,7 @@ from .MountManager import AutoMountManager
 from .AutoMount import iAutoMount
 from .MountEdit import AutoMountEdit
 from .UserDialog import UserDialog
-from . import netscan
+from . import smbscan as netscan
 from . import _
 
 

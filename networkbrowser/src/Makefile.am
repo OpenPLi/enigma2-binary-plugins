@@ -4,4 +4,4 @@ install_PYTHON = *.py
 
 install_DATA = *.info LICENSE
 
-SUBDIRS = icons lib
+SUBDIRS = icons
