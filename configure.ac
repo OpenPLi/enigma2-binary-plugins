@@ -81,7 +81,6 @@ networkbrowser/meta/Makefile
 networkbrowser/po/Makefile
 networkbrowser/src/Makefile
 networkbrowser/src/icons/Makefile
-networkbrowser/src/lib/Makefile
 
 vps/Makefile
 vps/meta/Makefile
