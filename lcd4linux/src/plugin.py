@@ -5742,7 +5742,6 @@ class LCDdisplayConfig(ConfigListScreen, Screen):
 			"menu": self.SetupMenu,
 			"displayHelp": self.Exchange,
 			"ok": self.keyOK,
-			"seekFwd": self.NextScreenKey,
 			"info": self.ResetInfos
 		}, -1)
 		self.mode = _("On")
